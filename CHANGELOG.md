@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [4.0.2] - 2026-12-15
+
+### Changed
+
+- The `svelte` peer dependency now requires `>=5.60` (was `>=5.51.2`).
+- `engines.node` now declares Node.js 24.24.0 or newer (was 24.22.3).
+
 ## [4.0.1] - 2026-12-10
 
 ### Changed
